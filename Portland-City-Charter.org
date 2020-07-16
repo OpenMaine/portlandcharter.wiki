@@ -35,9 +35,7 @@ and economic life, in order to enrich and strengthen our
 community and our common future.
 (Referendum 11/2/10)
 ** ARTICLE I. GRANT OF POWERS TO THE CITY
-City of Portland Charter
-Code of Ordinances
-Article I Rev. 12-6-12
+
 *** Section 1. Corporate existence retained.
 The inhabitants of the City of Portland shall continue to
 be a body politic and corporate by the name of the City of
@@ -76,9 +74,7 @@ of such city, and all powers granted by this charter, except as
 herein otherwise provided, shall be vested in the city council.
 (Referendum 11/2/10)
 **ARTICLE II. CITY COUNCIL
-City of Portland Charter
-Code of Ordinances
-Article II Rev. 3/3/2020
+
 ***Section 1. City to be divided into election districts.
 For the purpose of all elections the city, including its
 islands, shall be divided into five (5) districts to establish
@@ -116,9 +112,6 @@ All candidates must be residents of the city for a period
 of at least three (3) months prior to the date on or before
 which nomination papers are to be filed. The candidate from each
 of the five (5) districts must be a resident of such district 
-City of Portland Charter
-Code of Ordinances
-**Article II Rev. 3/3/2020
 for a period of at least three (3) months prior to the date on
 or before which the nomination papers are to be filed.
 Beginning with the regular municipal election in November,
@@ -158,9 +151,6 @@ cast in that round. In each successive round, each
 voter's ballot shall count as a single vote for
 whichever candidate the voter has ranked highest who
 has not been eliminated in a prior round, if any. 
-City of Portland Charter
-Code of Ordinances
-**Article II Rev. 3/3/2020
 (d) After the first round, a majority is determined as at
 least one (1) more than fifty percent (50%) of the
 votes cast for a remaining candidate in a particular
@@ -198,9 +188,7 @@ Section 5. Mayor’s powers and duties.
 The mayor shall be the official head of the city,
 responsible for providing leadership, and shall have the
 following powers and duties: 
-City of Portland Charter
-Code of Ordinances
-Article II Rev. 3/3/2020
+
 (a) To articulate the city’s vision and goals and build
 coalitions to further such vision and goals. The
 mayor shall give an annual state of the city address
@@ -238,9 +226,7 @@ city manager to the city council;
 board of public education and the public to secure
 passage by the city council of the annual city and
 school budgets;
-City of Portland Charter
-Code of Ordinances
-Article II Rev. 3/3/2020
+
 (i) To exercise veto power over the annual city
 appropriation as provided in article VII, section 8;
 (j) To establish performance guidelines in conjunction
@@ -281,9 +267,7 @@ shall select an acting mayor from among its membership until
 such time as the mayor is able to resume his or her duties or a
 vacancy is declared pursuant to section 7 below and a new mayor
 elected. (Referendum 6/13/78; 11/7/00; 11/2/10)
-City of Portland Charter
-Code of Ordinances
-Article II Rev. 3/3/2020
+
 Section 7. Vacancies.
 A vacancy in the membership of the city council shall occur
 upon the happening of the following: (1) the death of a member;
@@ -323,9 +307,6 @@ The city council shall meet at the usual place for holding
 meetings on the first Monday in December following the regular
 municipal election, or as soon thereafter as possible, and at
 such meeting the mayor and councilors-elect shall be sworn to 
-City of Portland Charter
-Code of Ordinances
-Article II Rev. 3/3/2020
 the faithful discharge of their duties by a justice of the
 peace, or by the city clerk. The city council shall at such
 meeting establish by resolution or rule a regular place and time
@@ -364,9 +345,6 @@ of all ordinances and entered on the record of the proceedings
 of the city council by the clerk. The yeas and nays shall be
 taken on the passage of any order or resolve when called for by
 any member of the city council. Every ordinance, order, and 
-City of Portland Charter
-Code of Ordinances
-Article II Rev. 3/3/2020
 resolve shall require on final passage the affirmative vote of
 at least five (5) members of the city council. No ordinance
 shall take effect until thirty (30) days after its passage and
@@ -380,7 +358,7 @@ ordinances, orders, or resolves shall contain a section in which
 the emergency is set forth and defined, provided, however, that
 the declaration of such emergency by the city council shall be
 conclusive. (Referendum 11/2/10)
-ARTICLE III. BOARD OF PUBLIC EDUCATION
+**ARTICLE III. BOARD OF PUBLIC EDUCATION
 Section 1. Composition, election, tenure of office,
 compensation.
 The board of public education shall be composed of nine (9)
@@ -405,9 +383,6 @@ other than the mayor. The city council shall provide additional
 compensation to the chair of the school board appropriate to
 reflect his or her additional responsibilities as chair.
 (Referenda 11/2/76; 6/13/78; 11/4/86; 11/3/87; 11/2/10)
-City of Portland Charter
-Code of Ordinances
-Article III Rev. 12-6-12
 Section 2. Chair.
 On the first Monday in December following the regular
 municipal election, or as soon thereafter as possible, the board
@@ -444,9 +419,6 @@ upon school committees and school boards by the laws of this
 state, except as otherwise provided in this charter. (Referendum
 11/2/10)
 Section 5. School budget.
-City of Portland Charter
-Code of Ordinances
-Article III Rev. 12-6-12
 Not later than three and one-half (3.5) months before the
 end of the fiscal year, the superintendent shall submit to the
 school board budget estimates of the various sums required for
@@ -489,9 +461,6 @@ A budget hearing on such budget estimates shall be held
 prior to final action by the city council. The city council in
 its appropriation resolve for the ensuing year shall, in
 addition to amounts appropriated for other general city 
-City of Portland Charter
-Code of Ordinances
-Article III Rev. 12-6-12
 purposes, appropriate one gross amount for the support of the
 public schools, which amount shall not be less than the sum
 required to be appropriated for such purposes by the general
@@ -532,10 +501,7 @@ and shortens the time for obtaining and filing nomination
 petitions established in article IV, section 6. Such election
 shall be called and held and nominations made as in other
 elections. (Referenda 11/2/76; 11/4/86; 11/2/99; 11/2/10)
-City of Portland Charter
-Code of Ordinances
-Article IV Rev. 3/3/2020
-ARTICLE IV. ELECTIONS
+**ARTICLE IV. ELECTIONS
 Section 1. Continuity in office.
 In the event redistricting of the city shall cause a then
 council member or school board member to reside in a district
@@ -572,9 +538,7 @@ and a certificate of such oath shall be entered by the clerk on
 the records of such ward. (Referenda 11/2/76; 6/13/78; 11/4/86, 11/4/08;
 11/2/10)
 Section 4. Nominations.
-City of Portland Charter
-Code of Ordinances
-Article IV Rev. 3/3/2020
+
 The nominations of all candidates for elective offices
 provided for by this charter shall be by petition. The petition
 of a candidate for an at large council seat or at large school
@@ -613,9 +577,6 @@ and that the signatures appended thereto were made in his or her
 presence and are the signatures of the persons whose names they
 purport to be.
 (Signed) ________________________________.
-City of Portland Charter
-Code of Ordinances
-Article IV Rev. 3/3/2020
 Subscribed and sworn to before me this ________ day of ____,
 _______.
 ____
@@ -655,9 +616,6 @@ consistent with the voting machines used and the form of any
 state ballot(s), and the use of ranked choice voting. Ballots
 for use in elections under this charter shall contain the names
 of the various candidates, with their residence, and the office 
-City of Portland Charter
-Code of Ordinances
-Article IV Rev. 3/3/2020
 for which they are candidates, and instructions on how to mark
 the ballot. The candidates for each office shall be grouped
 under the title of each office, plainly and distinctly marked.
@@ -696,9 +654,6 @@ inconsistent with article II, section 3, in which case the
 charter provisions shall govern, and the results thereof
 delivered to the city clerk by the wardens. (Referendum 11/2/10)
 Section 10. Canvass of returns.
-City of Portland Charter
-Code of Ordinances
-Article IV Rev. 3/3/2020
 The city clerk shall examine the records of the several
 voting places and within forty-eight (48) hours after such
 election shall determine and declare the successful candidates
@@ -731,11 +686,8 @@ Nothing in this charter shall prohibit the use of
 electronic or revised voting methods and procedures to the
 extent authorized by state and/or federal law. (Referenda 11/4/08;
 11/6/2018)
-ARTICLE V. RECALL
+**ARTICLE V. RECALL
 Section 1. Applicability.
-City of Portland Charter
-Code of Ordinances
-Article V Rev. 12-6-12
 Any member of either the city council or the school board
 may be recalled and removed from office by the registered voters
 of the City of Portland, as hereinafter provided, except that
@@ -778,9 +730,6 @@ places where petitions may be signed shall be given by
 publication at least forty-eight (48) hours in advance and such
 notice shall contain the specific location of such public place
 or places, the dates it or they will be open, and the times 
-City of Portland Charter
-Code of Ordinances
-Article V Rev. 12-6-12
 during which petitions may be signed. In the case of either a
 district councilor or a district school board member, the city
 clerk shall select one (1) site outside of city hall, but within
@@ -820,9 +769,6 @@ of a new petition for the same purpose, except that such new
 petition shall not be filed within twelve (12) months from the
 date of the receipt of the clerk's certificate by the city
 council. (Referenda 11/4/86; 11/2/10)
-City of Portland Charter
-Code of Ordinances
-Article V Rev. 12-6-12
 Section 4. Calling of recall election.
 If the clerk's certificate should show that the petitions
 are sufficient, he or she shall submit them, together with the
@@ -861,9 +807,6 @@ case of a vacancy in the office.
 If a majority of those voting should decline to recall a
 particular official, then no proceedings, seeking the recall of
 that same official, shall be initiated under this article within 
-City of Portland Charter
-Code of Ordinances
-Article V Rev. 12-6-12
 twelve (12) months from the date of the election in which his or
 her recall was sought. (Referendum 11/4/86)
 Section 7. Election may be ordered.
@@ -874,7 +817,7 @@ office until the recount or dispute has been finally determined;
 and the provisions of article II, section 7 and article III,
 section 6, relating to vacancies in the city council or school
 board, shall be stayed. (Referendum 11/4/86; 11/2/10)
-ARTICLE VI. ADMINISTRATIVE OFFICERS
+**ARTICLE VI. ADMINISTRATIVE OFFICERS
 Section 1. Appointments.
 (a) The following officers shall be appointed by vote of
 at least five (5) members of the city council: city manager,
@@ -899,9 +842,6 @@ reassignment of all such departments, divisions, agencies,
 offices and boards; provided, however, there shall be a director
 of finance to perform the functions specified in article VII of
 this Charter. The city council shall, by ordinance, designate 
-City of Portland Charter
-Code of Ordinances
-Article VI Rev. 12-6-12
 those department heads responsible for performing duties required
 by state law. (Referendum 11/4/86)
 Section 3. Civil service rules.
@@ -939,9 +879,6 @@ matter in the line of that officer’s or employee’s city
 employment. Notwithstanding the foregoing, nothing
 herein is intended to prevent the city manager from assigning
 staff to work and communicate directly with councilors, boards 
-City of Portland Charter
-Code of Ordinances
-Article VI Rev. 12-6-12
 and commissions, council committees, neighborhood and other
 groups and organizations, on city work.
 The city manager's powers and duties shall be as follows:
@@ -975,9 +912,6 @@ plan for annual presentation to the city council,
 which plan includes the following:
 1. A one (1) year plan of specific projects and
 their cost; 
-City of Portland Charter
-Code of Ordinances
-Article VI Rev. 12-6-12
 2. A two (2) through five (5) year plan of specific
 projects and general categories, and amounts of
 proposed spending and funding sources; and
@@ -1014,10 +948,7 @@ the City of Portland on the effective date of this charter shall
 continue in such capacity until a successor is appointed and
 qualified as provided herein, unless sooner removed by the
 appointive power designated herein. (Referendum 11/4/86; 11/2/10)
-City of Portland Charter
-Code of Ordinances
-Article VI Rev. 12-6-12
-ARTICLE VII. BUSINESS AND FINANCIAL PROVISIONS
+**ARTICLE VII. BUSINESS AND FINANCIAL PROVISIONS
 Section 1. Accounts and records.
 Accounts shall be kept by the director of finance, showing
 the financial transactions of all departments of the city, and
@@ -1051,9 +982,6 @@ The fiscal year of the city shall be July 1 through June
 30, or such other fiscal year as the city council shall
 determine. (Referenda 6/13/78; 11/4/86; 11/2/10))
 Section 5. Annual budget.
-City of Portland Charter
-Code of Ordinances
-Article VII Rev. 12-6-12
 Not later than two (2) months before the end of the fiscal
 year, the city manager shall submit to the city council a
 proposed city budget prepared by the city manager for the
@@ -1091,9 +1019,6 @@ general city purposes and additionally one gross amount for
 school purposes as required by section 5 of article III. The
 total amount appropriated shall not exceed the estimated revenue
 of the city.
-City of Portland Charter
-Code of Ordinances
-Article VII Rev. 12-6-12
 If it fails to adopt such resolve by this date, the city
 council may make appropriation for current departmental
 expenses, chargeable to the appropriation for the year, when
@@ -1133,9 +1058,6 @@ may be overridden by a vote of at least six (6) members of the
 city council. The mayor shall not vote on such override item.
 If a veto is overridden, the general city purposes
 appropriation will take effect on the first day of the fiscal 
-City of Portland Charter
-Code of Ordinances
-Article VII Rev. 12-6-12
 year, or on the day immediately following the override vote, if
 such vote is after the first day of the fiscal year.
 If a veto is not overridden, then at the same meeting the
@@ -1174,9 +1096,6 @@ applying to Portland, by the issue and sale of bonds or notes
 pledged on the credit of the city, or on the revenues or assets
 of the projects financed with the proceeds of such borrowings,
 the proceeds to be used for the acquisition of land, the 
-City of Portland Charter
-Code of Ordinances
-Article VII Rev. 12-6-12
 construction, reconstruction, major alteration, extraordinary
 repairs, and equipment of buildings and other permanent public
 improvements, the purchase of departmental equipment, for
@@ -1217,9 +1136,6 @@ in the Revised Statutes of the State of Maine and acts
 amendatory thereof and additional thereto. (Referendum 11/4/86;
 11/2/10)
 Section 13. Payments.
-City of Portland Charter
-Code of Ordinances
-Article VII Rev. 12-6-12
 The director of finance shall establish adequate financial
 controls to reasonably ensure that all payrolls, bills and other
 claims and demands against the city are in proper form,
@@ -1257,9 +1173,6 @@ city for a single capital improvement or item of
 capital equipment; or
 (2) Orders or resolves directly or indirectly obligating
 the city to expend, over a term greater than one (1) 
-City of Portland Charter
-Code of Ordinances
-Article VII Rev. 12-6-12
 municipal year, municipal tax funds in excess of an
 amount greater than seven and one-half one-hundredths
 of one (1) percent of the last certified state
@@ -1297,10 +1210,7 @@ or resolve shall be substantially as follows:
 Shall the order or resolve entitled "____
 ____", be approved?
 (Referendum 11/4/86; 11/2/10)
-ARTICLE VIII. MISCELLANEOUS PROVISIONS
-City of Portland Charter
-Code of Ordinances
-Article VIII Rev. 12-6-12
+**Article VIII Rev. 12-6-12
 Section 1. No personal interest.
 No member of the city council or school board or board or
 commission thereof and no officer or employee of the city or
@@ -1338,9 +1248,6 @@ those granted to the public generally. (Referenda 11/4/86;
 Section 2. Ordinances, rules and regulations continued.
 All ordinances in force at the time that this charter takes
 effect, not inconsistent with this charter, shall continue in 
-City of Portland Charter
-Code of Ordinances
-Article VIII Rev. 12-6-12
 force until amended or repealed. All rules and regulations of
 the municipal officers or of any office of the City of Portland
 in force at the time that this charter takes effect, not
