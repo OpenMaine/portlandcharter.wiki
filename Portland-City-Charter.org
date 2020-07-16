@@ -73,9 +73,9 @@ All other powers now or hereafter vested in the inhabitants
 of such city, and all powers granted by this charter, except as
 herein otherwise provided, shall be vested in the city council.
 (Referendum 11/2/10)
-**ARTICLE II. CITY COUNCIL
 
-***Section 1. City to be divided into election districts.
+** ARTICLE II. CITY COUNCIL
+*** Section 1. City to be divided into election districts.
 For the purpose of all elections the city, including its
 islands, shall be divided into five (5) districts to establish
 compact and contiguous districts of approximately equal
@@ -83,7 +83,7 @@ population.
 The city council for voting purposes may by ordinance
 divide the election districts into voting districts. (Referenda
 11/2/76; 6/13/78; 11/4/86; 11/2/11)
-***Section 2. Composition, election, tenure of office.
+*** Section 2. Composition, election, tenure of office.
 The city council shall be composed of nine (9) members,
 including the mayor who shall be one of the nine (9) members of
 the city council, and shall hold office for a term of three (3)
@@ -125,7 +125,7 @@ of mayor shall be four (4) years, with a maximum limit of two
 (2) consecutive terms. The election and position of mayor shall
 be a non-partisan, full-time position. (Referenda 12/1/75; 6/13/78;
 11/4/86; 11/3/87; 11/2/10; 11/6/12)
-***Section 3. Ranked choice voting; instant runoff tabulation.
+*** Section 3. Ranked choice voting; instant runoff tabulation.
 For the positions of mayor, city councilor, and school
 board member, the city clerk shall implement a ranked choice
 voting protocol according to these guidelines:
@@ -160,7 +160,7 @@ consistent with this subsection to implement these
 provisions. The ballot shall contain instructions on
 how to vote for each office.
 (Referenda 11/2/2010; 3/3/2020)
-**Section 4. Compensation of councilors and mayor.
+*** Section 4. Compensation of councilors and mayor.
 Except as otherwise provided in the paragraph below for the
 mayor’s compensation, the city council shall by order establish
 the amount each member shall be entitled to receive as
@@ -184,7 +184,7 @@ No member shall hold any office or employment the
 compensation of which is payable by the city or school
 department during the term for which he or she was elected.
 (Referenda 12/1/75; 6/13/78; 11/4/86; 11/3/87; 11/2/10)
-Section 5. Mayor’s powers and duties.
+*** Section 5. Mayor’s powers and duties.
 The mayor shall be the official head of the city,
 responsible for providing leadership, and shall have the
 following powers and duties: 
@@ -254,7 +254,7 @@ Notwithstanding the foregoing, the city manager shall be in
 charge of the day to day operations of the city and
 administration of the city budgets approved by the council.
 (Referendum 11/2/10)
-Section 6. Absence or disability of mayor; acting mayor.
+*** Section 6. Absence or disability of mayor; acting mayor.
 In the temporary absence or disability of the mayor, the
 mayor may select an acting mayor from among the other council
 members and such person shall perform the duties of the mayor
@@ -268,7 +268,7 @@ such time as the mayor is able to resume his or her duties or a
 vacancy is declared pursuant to section 7 below and a new mayor
 elected. (Referendum 6/13/78; 11/7/00; 11/2/10)
 
-Section 7. Vacancies.
+*** Section 7. Vacancies.
 A vacancy in the membership of the city council shall occur
 upon the happening of the following: (1) the death of a member;
 (2) the effective date of the resignation of a member; (3) the
@@ -302,7 +302,7 @@ or is declared, unless the council, by a vote of at least six
 (6) of its members, calls a special election on an earlier date.
 Such election shall be called and held and nominations made as
 in other elections. (Referenda 11/2/76; 11/4/86; 11/2/99; 11/2/10)
-Section 8. Meetings of the council.
+*** Section 8. Meetings of the council.
 The city council shall meet at the usual place for holding
 meetings on the first Monday in December following the regular
 municipal election, or as soon thereafter as possible, and at
@@ -312,20 +312,20 @@ peace, or by the city clerk. The city council shall at such
 meeting establish by resolution or rule a regular place and time
 for holding its meetings, and shall meet regularly at least
 twice each month. (Referenda 6/13/78; 11/4/86; 11/7/00; 11/2/10)
-Section 9. Special meetings.
+*** Section 9. Special meetings.
 Special meetings may be called by the mayor, and in case of
 his or her absence, disability, or refusal, may be called by
 five (5) or more members of the city council. At least twentyfour (24) hours notice of the time and place of holding such
 special meeting shall be given to all members of the city
 council. (Referendum 11/2/10)
-Section 10. Quorum.
+*** Section 10. Quorum.
 Five (5) members of the city council shall constitute a
 quorum for the transaction of business, but a smaller number may
 adjourn from time to time. At least twenty-four (24) hours
 notice of the time and place of holding such adjourned meeting
 shall be given to all members who were not present at the
 meeting from which adjournment was taken. (Referendum 11/2/10)
-Section 11. Procedure.
+*** Section 11. Procedure.
 The city council shall keep a record of its proceedings and
 shall determine its own rules of procedure and make lawful
 regulations for enforcing the same. The meetings of the city
@@ -358,8 +358,8 @@ ordinances, orders, or resolves shall contain a section in which
 the emergency is set forth and defined, provided, however, that
 the declaration of such emergency by the city council shall be
 conclusive. (Referendum 11/2/10)
-**ARTICLE III. BOARD OF PUBLIC EDUCATION
-Section 1. Composition, election, tenure of office,
+** ARTICLE III. BOARD OF PUBLIC EDUCATION
+*** Section 1. Composition, election, tenure of office,
 compensation.
 The board of public education shall be composed of nine (9)
 members who shall hold office, except as hereinafter provided,
@@ -383,7 +383,7 @@ other than the mayor. The city council shall provide additional
 compensation to the chair of the school board appropriate to
 reflect his or her additional responsibilities as chair.
 (Referenda 11/2/76; 6/13/78; 11/4/86; 11/3/87; 11/2/10)
-Section 2. Chair.
+*** Section 2. Chair.
 On the first Monday in December following the regular
 municipal election, or as soon thereafter as possible, the board
 of public education shall elect one of its members as chair for
@@ -395,7 +395,7 @@ of the school board and the mayor, the chair shall deliver an
 annual address on the “state of the public education system in
 Portland” to the city council and the public. (Referenda 11/2/76;
 6/13/78; 11/7/00; 11/2/10)
-Section 3. Organization.
+*** Section 3. Organization.
 The school board shall meet for organization on the first
 Monday in December following the regular municipal election, or
 as soon thereafter as possible. The members-elect shall be sworn
@@ -410,7 +410,7 @@ from time to time. At least twenty-four (24) hours notice of
 the time and place of holding such adjourned meeting shall be
 given to all members who were not present at the meeting from
 which adjournment was taken. (Referenda 6/13/78; 11/7/00; 11/2/10)
-Section 4. Powers and duties.
+*** Section 4. Powers and duties.
 The board of public education shall have all the powers,
 and perform all the duties in regard to the care and management,
 including sound fiscal management, conduct, and control of the
@@ -418,7 +418,7 @@ public schools of the city, which are now conferred and imposed
 upon school committees and school boards by the laws of this
 state, except as otherwise provided in this charter. (Referendum
 11/2/10)
-Section 5. School budget.
+*** Section 5. School budget.
 Not later than three and one-half (3.5) months before the
 end of the fiscal year, the superintendent shall submit to the
 school board budget estimates of the various sums required for
@@ -470,7 +470,7 @@ six (6) members of the city council. Such appropriation shall be
 expended under the direction and control of the school board but
 no such appropriation shall be exceeded except by consent of the
 city council. (Referendum 6/13/78; 11/2/10)
-Section 6. Vacancies.
+*** Section 6. Vacancies.
 A vacancy in the membership of the board of public
 education shall occur upon the happening of the following: (1)
 the death of a member; (2) the effective date of the resignation
@@ -501,8 +501,8 @@ and shortens the time for obtaining and filing nomination
 petitions established in article IV, section 6. Such election
 shall be called and held and nominations made as in other
 elections. (Referenda 11/2/76; 11/4/86; 11/2/99; 11/2/10)
-**ARTICLE IV. ELECTIONS
-Section 1. Continuity in office.
+** ARTICLE IV. ELECTIONS
+*** Section 1. Continuity in office.
 In the event redistricting of the city shall cause a then
 council member or school board member to reside in a district
 other than that from which such person was elected, the office
@@ -514,7 +514,7 @@ redistricting shall be deemed to represent the newly constituted
 district of the same numerical designation as that formerly
 represented and shall continue to serve in that capacity until
 expiration of his or her term. (Referenda 6/13/78; 11/4/86; 11/2/10)
-Section 2. Regular municipal election.
+*** Section 2. Regular municipal election.
 On the first Tuesday after the first Monday in November of
 each year, the regular municipal election shall be held and the
 registered voters of the city or district, as the case may be,
@@ -523,7 +523,7 @@ school board as may be necessary to fill the offices of those
 whose terms would then normally expire and fill any existing
 vacancy in an unexpired term of office. (Referenda 12/1/75; 11/2/76;
 6/13/78; 11/4/86; 11/7/00; 11/6/01; 11/2/10)
-Section 3. Wardens and ward clerks.
+*** Section 3. Wardens and ward clerks.
 The wardens and ward clerks shall be nominated by the city
 clerk and appointed by order of the city council. They shall be
 and remain residents of the city and all other qualifications
@@ -537,7 +537,7 @@ qualified under the statutes of the state to administer oaths,
 and a certificate of such oath shall be entered by the clerk on
 the records of such ward. (Referenda 11/2/76; 6/13/78; 11/4/86, 11/4/08;
 11/2/10)
-Section 4. Nominations.
+*** Section 4. Nominations.
 
 The nominations of all candidates for elective offices
 provided for by this charter shall be by petition. The petition
@@ -551,7 +551,7 @@ not less than seventy-five (75) nor more than one hundred fifty
 sign petitions for more than one (1) candidate for each office
 to be filled at the election. (Referenda 12/1/75; 11/2/76; 11/4/86;
 11/4/08; 11/2/10)
-Section 5. Form of nomination petition.
+*** Section 5. Form of nomination petition.
 The signatures to nomination petitions need not all be
 affixed to one nomination petition, but to each separate
 petition there shall be attached an affidavit of the circulator
@@ -584,7 +584,8 @@ Attorney, State of Maine Bar #____
 Notary Public
 If this petition is deemed insufficient by the city clerk, he or
 she shall forthwith notify by mail ________ at ________. (Referendum 11/2/10)
-Section 6. Filing of nomination petitions, and acceptance of
+
+*** Section 6. Filing of nomination petitions, and acceptance of
 nomination.
 The city clerk shall make nomination petitions available to
 the candidates one hundred and twenty-seven (127) days prior to
@@ -609,7 +610,8 @@ office provided for by this charter, and no person shall
 simultaneously hold more than one (1) elective office provided
 for by this charter. (Referenda 11/2/76; 6/13/78; 11/4/86; 11/6/01;
 11/4/08; 11/2/10)
-Section 7. Form of ballot.
+
+*** Section 7. Form of ballot.
 All official ballots for use in all municipal elections
 shall be prepared by the city clerk and furnished by the city,
 consistent with the voting machines used and the form of any
@@ -636,7 +638,7 @@ In preparing all ballots for election under this charter,
 the city clerk shall arrange the names of all qualified
 candidates for each office in alphabetical order according to
 surnames. (Referenda 11/2/2010; 3/3/2020))
-Section 8. Specimen ballots.
+*** Section 8. Specimen ballots.
 The city clerk shall cause specimen or sample ballots to be
 prepared and to be posted in public places in each ward and
 voting precinct and advertised in the newspapers not later than
@@ -647,13 +649,13 @@ with the residence of each, instructions to voters, and such
 measures as may be submitted to the voters by the legislature or
 by the city council. Such specimen ballots shall also be without
 party mark or designation. (Referendum 11/6/01; 11/2/10)
-Section 9. Count of ballots.
+*** Section 9. Count of ballots.
 Upon closing of the polls, ballots shall be counted in
 accordance with Title 21-A, Maine Revised Statutes, unless
 inconsistent with article II, section 3, in which case the
 charter provisions shall govern, and the results thereof
 delivered to the city clerk by the wardens. (Referendum 11/2/10)
-Section 10. Canvass of returns.
+*** Section 10. Canvass of returns.
 The city clerk shall examine the records of the several
 voting places and within forty-eight (48) hours after such
 election shall determine and declare the successful candidates
@@ -667,7 +669,7 @@ runoff tabulation as provided in such section until the
 candidate with the majority of votes cast is determined. The
 city clerk shall provide written notice of the election results
 to all candidates. (Referenda 11/6/01; 11/2/10; 3/3/2020)
-Section 11. State election laws applicable.
+*** Section 11. State election laws applicable.
 The laws of the state in Title 21-A of the Revised Statutes
 relating to the qualifications of electors, registration, the
 manner of voting, the duties of election officials, and all
@@ -686,8 +688,8 @@ Nothing in this charter shall prohibit the use of
 electronic or revised voting methods and procedures to the
 extent authorized by state and/or federal law. (Referenda 11/4/08;
 11/6/2018)
-**ARTICLE V. RECALL
-Section 1. Applicability.
+** ARTICLE V. RECALL
+*** Section 1. Applicability.
 Any member of either the city council or the school board
 may be recalled and removed from office by the registered voters
 of the City of Portland, as hereinafter provided, except that
@@ -696,7 +698,7 @@ has one (1) year or less to serve in his or her term, i.e., any
 petition to recall a member must be certified by the clerk no
 later than November 30 of the year prior to that member’s next
 scheduled November re-election date. (Referenda 11/4/86; 11/2/10)
-Section 2. Petition for recall.
+*** Section 2. Petition for recall.
 In the case of either an at large member of the city
 council or of the school board, any five hundred (500)
 registered voters of the city may affirm and file with the city
@@ -753,7 +755,7 @@ of the city, or in the case of a district councilor or district
 member of the school board, by at least fifteen hundred (1,500)
 registered voters of that member’s district. (Referenda 12/1/75,
 11/4/86; 11/2/10)
-Section 3. Verification of recall petition.
+*** Section 3. Verification of recall petition.
 At the expiration of the thirty (30) day period for signing
 petitions described in section 2, the city clerk shall declare
 the petition closed and, within ten (10) days thereafter, shall
@@ -769,7 +771,7 @@ of a new petition for the same purpose, except that such new
 petition shall not be filed within twelve (12) months from the
 date of the receipt of the clerk's certificate by the city
 council. (Referenda 11/4/86; 11/2/10)
-Section 4. Calling of recall election.
+*** Section 4. Calling of recall election.
 If the clerk's certificate should show that the petitions
 are sufficient, he or she shall submit them, together with the
 clerk's certification, to the city council at its next regular
@@ -790,14 +792,14 @@ an at large member of the council or school board; only the
 registered voters of the applicable district may vote on the
 recall of a district member of the council or school board.
 (Referenda 11/4/86; 11/2/10)
-Section 5. Form of ballot.
+*** Section 5. Form of ballot.
 Unless the member or members whose removal is sought shall
 have resigned within ten (10) days after the receipt by the city
 council of the clerk's certificate, the form of the question to
 be submitted to the voters shall, as nearly as possible, be:
 "Shall (name of official and his or her title) be recalled?"
 (Referendum 11/4/86)
-Section 6. Count of ballots.
+*** Section 6. Count of ballots.
 In case a majority of those voting for and against the
 recall of any official shall vote in favor of recalling such
 official, he or she shall be thereby removed, and, in that
@@ -809,7 +811,7 @@ particular official, then no proceedings, seeking the recall of
 that same official, shall be initiated under this article within 
 twelve (12) months from the date of the election in which his or
 her recall was sought. (Referendum 11/4/86)
-Section 7. Election may be ordered.
+*** Section 7. Election may be ordered.
 If a member of either the city council or school board who
 is recalled should either request a recount or dispute the
 election as permitted by law, then that member shall remain in
@@ -817,8 +819,8 @@ office until the recount or dispute has been finally determined;
 and the provisions of article II, section 7 and article III,
 section 6, relating to vacancies in the city council or school
 board, shall be stayed. (Referendum 11/4/86; 11/2/10)
-**ARTICLE VI. ADMINISTRATIVE OFFICERS
-Section 1. Appointments.
+** ARTICLE VI. ADMINISTRATIVE OFFICERS
+*** Section 1. Appointments.
 (a) The following officers shall be appointed by vote of
 at least five (5) members of the city council: city manager,
 city clerk, and corporation counsel, and they may appoint
@@ -831,7 +833,7 @@ confirmation by the city council.
 (d) All other employees shall be appointed by the city
 manager upon recommendation of the heads of their departments.
 (Referendum 11/4/86; 11/2/10)
-Section 2. Organizational powers.
+*** Section 2. Organizational powers.
 The city council shall have power to provide by ordinance
 for the organization, conduct, and operation of the departments,
 agencies, offices, and boards of the city, for the creation of
@@ -844,20 +846,20 @@ of finance to perform the functions specified in article VII of
 this Charter. The city council shall, by ordinance, designate 
 those department heads responsible for performing duties required
 by state law. (Referendum 11/4/86)
-Section 3. Civil service rules.
+*** Section 3. Civil service rules.
 The city council shall provide by ordinance for a system of
 civil service rules for the appointment, promotion, demotion,
 lay-off, reinstatement, suspension, and removal of the members
 of the police department and of the fire department, other than
 the chiefs of such departments, and for a civil service
 commission to administer the same.
-Section 4. Compensation and tenure of offices.
+*** Section 4. Compensation and tenure of offices.
 The city council shall fix by order the salaries of the
 appointees of the city council. Salaries of the appointees of
 the city manager shall be fixed by the city manager, subject to
 the approval of the city council. All appointive officers shall
 hold office during the pleasure of the appointing power.
-Section 5. Appointment; qualifications; powers and duties of the
+*** Section 5. Appointment; qualifications; powers and duties of the
 city manager.
 The city manager shall be chosen by the city council solely
 on the basis of character and executive administrative
@@ -923,7 +925,7 @@ as are requested or he or she deems advisable; and
 (k) To perform such other duties as may be prescribed by
 this charter or required by ordinance of the city
 council. (Referenda 11/4/86; 11/2/10)
-Section 6. Vacancy in office of city manager.
+*** Section 6. Vacancy in office of city manager.
 During any vacancy in the office of city manager, and
 during any absence or disability of the city manager of more
 than sixty (60) days, the city council shall designate a
@@ -937,19 +939,19 @@ manager. Before entering his or her duties, he or she shall give
 bond to the City of Portland in a sum and with surety or
 sureties to be approved by the city council. The premium on such
 bond is to be paid by the city. (Referendum 11/2/10)
-Section 7. Duties of administrative officers.
+*** Section 7. Duties of administrative officers.
 Duties of administrative officers shall be prescribed by
 the appointive power, but such duties shall not be inconsistent
 with this charter or any ordinance enacted by the city council
 as provided herein. (Referendum 11/4/86; 11/2/10)
-Section 8. Continuity in office.
+*** Section 8. Continuity in office.
 Any and all officers, department heads, and employees of
 the City of Portland on the effective date of this charter shall
 continue in such capacity until a successor is appointed and
 qualified as provided herein, unless sooner removed by the
 appointive power designated herein. (Referendum 11/4/86; 11/2/10)
-**ARTICLE VII. BUSINESS AND FINANCIAL PROVISIONS
-Section 1. Accounts and records.
+** ARTICLE VII. BUSINESS AND FINANCIAL PROVISIONS
+*** Section 1. Accounts and records.
 Accounts shall be kept by the director of finance, showing
 the financial transactions of all departments of the city, and
 the school department. Accounts shall be kept in such a manner
@@ -963,13 +965,13 @@ unencumbered balance. All the accounts of the city and the
 school department shall be audited annually by a qualified
 certified public accountant to be chosen by the city council.
 (Referendum 12/1/75; 11/2/10)
-Section 2. Collaboration between city and schools.
+*** Section 2. Collaboration between city and schools.
 To the extent practicable and lawful, the city and the
 school department shall endeavor to share staff and resources
 and otherwise cooperate with one another in order to provide
 better city and school services in a cost effective manner.
 (Referendum 11/2/10)
-Section 3. Reports.
+*** Section 3. Reports.
 The director of finance shall publish each month a set of
 financial statements reflecting the financial condition of the
 city and the school department, and such other financial
@@ -977,11 +979,11 @@ information as may be required by the city council.
 The director of finance shall produce a comprehensive
 financial report on an annual basis which conforms to “Generally
 Accepted Accounting Principles.” (Referendum 11/2/10)
-Section 4. Fiscal year.
+*** Section 4. Fiscal year.
 The fiscal year of the city shall be July 1 through June
 30, or such other fiscal year as the city council shall
 determine. (Referenda 6/13/78; 11/4/86; 11/2/10))
-Section 5. Annual budget.
+*** Section 5. Annual budget.
 Not later than two (2) months before the end of the fiscal
 year, the city manager shall submit to the city council a
 proposed city budget prepared by the city manager for the
@@ -994,7 +996,7 @@ manager, and shall give not less than ten (10) days prior public
 notice of such hearing, which hearing shall be at least ten (10)
 days before the final passage of the appropriation resolve.
 (Referenda 6/13/78; 11/4/86; 11/2/10)
-Section 6. Budget content.
+*** Section 6. Budget content.
 The proposed city budget prepared by the manager shall
 provide a complete financial plan of city general and enterprise
 funds and activities for the ensuing fiscal year. In organizing
@@ -1010,7 +1012,7 @@ expenditures of the current fiscal year and actual income and
 expenditures of the preceding fiscal year.
 The total of proposed expenditures shall not exceed the
 total of proposed income. (Referenda 6/13/78; 11/2/10)
-Section 7. Appropriation resolve.
+*** Section 7. Appropriation resolve.
 The city council shall adopt the annual appropriation
 resolve for the next fiscal year on or before the last day of
 the twelfth month of the fiscal year currently ending. Such
@@ -1036,7 +1038,7 @@ thereof, remaining after the purpose of the appropriation shall
 have been satisfied or abandoned. Such appropriations shall not
 be subject to the mayor’s veto in section 8 below. (Referenda
 6/13/78; 11/2/10)
-Section 8. Mayoral veto of general city purposes appropriations
+*** Section 8. Mayoral veto of general city purposes appropriations
 in the appropriation resolve.
 Within five (5) business days of the meeting at which the
 city council adopts the annual appropriation resolve, the mayor
@@ -1078,18 +1080,18 @@ go into effect as of the first day of the fiscal year, with
 expenditures chargeable to the appropriation for the year, until
 the appropriation for general city purposes is approved.
 (Referendum 11/2/10)
-Section 9. Unexpended appropriations.
+*** Section 9. Unexpended appropriations.
 All appropriations in the annual budget shall lapse at the
 close of the fiscal year unless specifically continued by order
 of the city council, and the unexpended appropriations shall be
 transferred to the appropriate fund balance account. (Referendum
 11/2/10)
-Section 10. Borrowing.
+*** Section 10. Borrowing.
 The borrowing of money by and for the city shall be limited
 as to form and purpose by section 11 and section 12 of this
 article. The credit of the city shall in no manner be loaned to
 any individual, association or corporation. (Referendum 11/2/10)
-Section 11. Bond issues.
+*** Section 11. Bond issues.
 Money may be borrowed, within the limits fixed by the
 constitution and statutes of the state, now or hereafter
 applying to Portland, by the issue and sale of bonds or notes
@@ -1119,7 +1121,7 @@ public hearing.
 Any order authorizing the issue of bonds must be approved
 by vote of at least seven (7) members of the city council.
 (Referenda 11/4/86; 11/5/91; 11/8/94; 11/2/99; 11/2/10)
-Section 12. Temporary loans.
+*** Section 12. Temporary loans.
 Money may be borrowed in anticipation of receipts from
 taxes during any fiscal year but the aggregate amount of such
 loans outstanding at any one (1) time shall not exceed eighty
@@ -1135,7 +1137,7 @@ power granted to towns and cities to borrow money as contained
 in the Revised Statutes of the State of Maine and acts
 amendatory thereof and additional thereto. (Referendum 11/4/86;
 11/2/10)
-Section 13. Payments.
+*** Section 13. Payments.
 The director of finance shall establish adequate financial
 controls to reasonably ensure that all payrolls, bills and other
 claims and demands against the city are in proper form,
@@ -1144,14 +1146,14 @@ The director of finance may require any claimant to make
 oath to the validity of his or her claim, may investigate any
 claim and for such purpose or purposes may examine witnesses
 under oath. (Referendum 11/2/10)
-Section 14. Bonds of officers.
+*** Section 14. Bonds of officers.
 The city council shall require a bond with sufficient
 surety or sureties, satisfactory to the city council, from all
 persons trusted with the collection, custody or disbursement of
 any of the public moneys; and may require such bond from such
 other officials as it may deem advisable; the premium charges
 for such bonds to be paid by the city. (Referendum 11/2/10)
-Section 15. Collection and custody of city moneys.
+*** Section 15. Collection and custody of city moneys.
 All moneys received by any officer, employee or agent of
 the city belonging to the city, or for or in connection with the
 business of the city, shall forthwith be paid by the officer,
@@ -1161,7 +1163,7 @@ federally insured banking institution or institutions or insured
 credit union or unions. All interest from all deposits of money
 belonging to the city shall accrue to the benefit of the city.
 (Referendum 11/2/10)
-Section 16. Voter referendum required for certain city council
+*** Section 16. Voter referendum required for certain city council
 actions.
 (a) The city council shall submit the following to voter
 referendum:
@@ -1210,8 +1212,8 @@ or resolve shall be substantially as follows:
 Shall the order or resolve entitled "____
 ____", be approved?
 (Referendum 11/4/86; 11/2/10)
-**Article VIII Rev. 12-6-12
-Section 1. No personal interest.
+** Article VIII Rev. 12-6-12
+*** Section 1. No personal interest.
 No member of the city council or school board or board or
 commission thereof and no officer or employee of the city or
 school department shall:
@@ -1245,7 +1247,7 @@ directly or indirectly, from any such person, firm, or
 corporation any service upon terms more favorable than
 those granted to the public generally. (Referenda 11/4/86;
 11/2/10)
-Section 2. Ordinances, rules and regulations continued.
+*** Section 2. Ordinances, rules and regulations continued.
 All ordinances in force at the time that this charter takes
 effect, not inconsistent with this charter, shall continue in 
 force until amended or repealed. All rules and regulations of
@@ -1253,13 +1255,13 @@ the municipal officers or of any office of the City of Portland
 in force at the time that this charter takes effect, not
 inconsistent with the provisions hereof, shall continue in force
 until amended or repealed.
-Section 3. Continuity of actions.
+*** Section 3. Continuity of actions.
 All rights, actions, proceedings, prosecutions and
 contracts of the city or any of its departments, pending or
 unexecuted when this charter goes into effect and not
 inconsistent therewith shall be enforced, continued or completed
 in all respects as though begun or executed hereunder.
-Section 4. Summons before city council and civil service
+*** Section 4. Summons before city council and civil service
 commission.
 The clerks of the supreme judicial and superior courts may
 issue summonses or subpoenas for witnesses to attend and to
@@ -1272,11 +1274,12 @@ supreme judicial or superior courts. Failure to obey a summons
 or subpoena shall be punished by the appropriate court in the
 same manner as contempt is punished under the general law.
 (Referendum 11/4/86)
-Section 5. Effect of private and special laws.
+*** Section 5. Effect of private and special laws.
 Private and special laws which apply to the City of
 Portland in effect on November 4, 1986 shall continue in force
 until amended or repealed. (Referendum 11/4/86)
-APPENDIX A
+
+** APPENDIX A
 Charter Legislative History
 1. Town of Portland incorporated by Act of Commonwealth of Massachusetts on
 July 4, 1786; Town of Portland Records, p. 1
